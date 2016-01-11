@@ -10,5 +10,5 @@ Quelques infos importantes :
 c'est pour la prochaine version.
 
 Problèmes connus : 
- - PostgreSQL ne marche pas (d'ou le message d'erreur au démarrage de msfconsole, c'est pas bien grave et c'est sur ma TODO liste)
+ - PostgreSQL ne marche pas (d'où le message d'erreur au démarrage de msfconsole, c'est pas bien grave et c'est sur ma TODO liste)
  - openvas + gsad + redis ne marche pas non plus (pareil je m'en occupe)
