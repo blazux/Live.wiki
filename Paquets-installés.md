@@ -1,4 +1,4 @@
-La liste complète des paquets installé, pour les curieux : 
+Liste complète des paquets installés : 
  - arch-install-scripts
  - b43-fwcutter
  - btrfs-progs
